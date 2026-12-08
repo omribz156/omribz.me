@@ -102,6 +102,16 @@ produced visually inspected 1200x630 PNGs. The existing 3 type hints and Markdow
 deprecation notice remain. This is PR validation, not production verification;
 the website session handles integration and deployment.
 
+### December maintenance
+
+The December 7 scheduled audit on unchanged main (`a64224b`) reported two
+low and four moderate advisories. The November Satori change addressed one;
+its green checks predate the others. Refresh Astro and its RSS integration
+to resolve the Astro and fast-xml-parser findings. Declare patched Terser as
+a development dependency so Vite's optional peer resolves to a fixed version.
+Keep the weekly audit at low severity; these are dependency findings, not
+evidence of a production incident.
+
 ## Owner Account Checklist
 
 Not claims of completion:
